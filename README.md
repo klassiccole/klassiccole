@@ -102,7 +102,7 @@ My approach is to use AI where it is efficient and verifiable while retaining hu
 #### [Currency Calculator](https://github.com/klassiccole/currency_calculator)
 An ad-free Android app for counting a cash drawer, with a live-rate currency converter and precious metals reference prices.
 
-#### [Recollective](https://recollective.coled.cc)
+#### [Recollective](https://github.com/klassiccole/recollective)
 Movie & TV discovery and watch-tracking web app, self-hosted on my home server. Live-filtered TMDB browsing with IMDb rating filters, per-profile watched lists, wishlist, import/export, and guest mode.
 
 #### [Cyberflight Studios Website](https://github.com/klassiccole/Cyberflight_Studios_Website)
