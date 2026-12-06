@@ -99,13 +99,13 @@ My approach is to use AI where it is efficient and verifiable while retaining hu
 <a id="projects"></a> 
 ## 🧪 Projects I’m Proud Of
 
-#### 💰 [Currency Counter](https://github.com/KlassicCole/currency_calculator)
+#### [Currency Counter](https://github.com/KlassicCole/currency_calculator)
 An Android application for quickly counting cash and coins with a clean interface and offline support.
 
-#### 🎬 [Recollective](https://recollective.coled.cc)
+#### [Recollective](https://recollective.coled.cc)
 Movie & TV discovery and watch-tracking web app, self-hosted on my home server. Live-filtered TMDB browsing with IMDb rating filters, per-profile watched lists, wishlist, import/export, and guest mode.
 
-#### 📸 [Cyberflight Studios Website](https://github.com/klassiccole/Cyberflight_Studios_Website)
+#### [Cyberflight Studios Website](https://github.com/klassiccole/Cyberflight_Studios_Website)
 A website I designed, developed, and maintain for my digital media business. This project includes website development, content organization, and database-related work.
 
 <a id="cyberflight-studios"></a>
