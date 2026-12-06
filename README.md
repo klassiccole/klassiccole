@@ -39,12 +39,12 @@ I pay close attention to detail and take pride in creating work that is polished
 
 ### ✏️ Design Tools:
  <p align="center">
-   <img src="https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
-   <img src="https://img.shields.io/badge/-Fusion%20360-0696D7?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360" />
-   <img src="https://img.shields.io/badge/-SOLIDWORKS-E11F21?style=flat-square" alt="SOLIDWORKS" />
-   <img src="https://img.shields.io/badge/-Adobe%20Photoshop-31A8FF?style=flat-square" alt="Adobe Photoshop" />
-   <img src="https://img.shields.io/badge/-Adobe%20Lightroom-31A8FF?style=flat-square" alt="Adobe Lightroom" />
-   <img src="https://img.shields.io/badge/-Adobe%20Illustrator-FF9A00?style=flat-square" alt="Adobe Illustrator" />
+   <a href="https://www.figma.com/"><img src="https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" /></a>
+   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="https://img.shields.io/badge/-Fusion%20360-0696D7?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360" /></a>
+   <a href="https://www.solidworks.com/"><img src="https://img.shields.io/badge/-SOLIDWORKS-E11F21?style=flat-square" alt="SOLIDWORKS" /></a>
+   <a href="https://www.adobe.com/products/photoshop.html"><img src="https://img.shields.io/badge/-Adobe%20Photoshop-31A8FF?style=flat-square" alt="Adobe Photoshop" /></a>
+   <a href="https://www.adobe.com/products/photoshop-lightroom.html"><img src="https://img.shields.io/badge/-Adobe%20Lightroom-31A8FF?style=flat-square" alt="Adobe Lightroom" /></a>
+   <a href="https://www.adobe.com/products/illustrator.html"><img src="https://img.shields.io/badge/-Adobe%20Illustrator-FF9A00?style=flat-square" alt="Adobe Illustrator" /></a>
  </p>
 
 <a id="developer-and-engineer"></a>
@@ -64,18 +64,18 @@ My experience and interests include:
 ### 💻 Coding Languages and Applications:
 
 <p align="center">
- <img src="https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white" alt="Python" />
- <img src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
- <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
- <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
- <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
- <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
- <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
- <img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
- <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
- <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
- <img src="https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="Visual Studio Code" />
- <img src="https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white" alt="Android Studio" />
+ <a href="https://www.python.org/"><img src="https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
+ <a href="https://dev.java/"><img src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /></a>
+ <a href="https://kotlinlang.org/"><img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /></a>
+ <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+ <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+ <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /></a>
+ <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /></a>
+ <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /></a>
+ <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /></a>
+ <a href="https://www.sqlite.org/"><img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" /></a>
+ <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="Visual Studio Code" /></a>
+ <a href="https://developer.android.com/studio"><img src="https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white" alt="Android Studio" /></a>
   </p>
 
 <a id="ai-assisted-development"></a> 
@@ -87,13 +87,12 @@ My approach is to use AI where it is efficient and verifiable while retaining hu
 
 ### 🧠 AI Tools and Models:
 <p align="center">
- <img src="https://img.shields.io/badge/-OpenCode-000000?style=flat-square&logo=opencode&logoColor=white" alt="OpenCode" />
- <img src="https://img.shields.io/badge/-Pi-5A67D8?style=flat-square&logo=pi&logoColor=white" alt="Pi" />
- <img src="https://img.shields.io/badge/-DeepSeek-4D6BFE?style=flat-square&logo=deepseek&logoColor=white" alt="DeepSeek" />
- <img src="https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
- <img src="https://img.shields.io/badge/-ChatGPT-74AA9C?style=flat-square" alt="ChatGPT" />
- <img src="https://img.shields.io/badge/-Orca-0891B2?style=flat-square" alt="Orca" />
- <img src="https://img.shields.io/badge/-GLM-1C1C1C?style=flat-square" alt="GLM" />
+ <a href="https://opencode.ai/"><img src="https://img.shields.io/badge/-OpenCode-000000?style=flat-square&logo=opencode&logoColor=white" alt="OpenCode" /></a>
+ <a href="https://pi.dev/"><img src="https://img.shields.io/badge/-Pi-5A67D8?style=flat-square&logo=pi&logoColor=white" alt="Pi" /></a>
+ <a href="https://www.deepseek.com/"><img src="https://img.shields.io/badge/-DeepSeek-4D6BFE?style=flat-square&logo=deepseek&logoColor=white" alt="DeepSeek" /></a>
+ <a href="https://claude.ai/"><img src="https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" /></a>
+ <a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/-ChatGPT-74AA9C?style=flat-square" alt="ChatGPT" /></a>
+ <a href="https://orca.dev/"><img src="https://img.shields.io/badge/-Orca-0891B2?style=flat-square" alt="Orca" /></a>
 </p>
 
 <a id="projects"></a> 
