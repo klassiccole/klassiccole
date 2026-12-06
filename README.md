@@ -92,7 +92,7 @@ My approach is to use AI where it is efficient and verifiable while retaining hu
  <img src="https://img.shields.io/badge/-DeepSeek-4D6BFE?style=flat-square&logo=deepseek&logoColor=white" alt="DeepSeek" />
  <img src="https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
  <img src="https://img.shields.io/badge/-ChatGPT-74AA9C?style=flat-square" alt="ChatGPT" />
- <img src="https://img.shields.io/badge/-Grok-000000?style=flat-square" alt="Grok" />
+ <img src="https://img.shields.io/badge/-Orca-0891B2?style=flat-square" alt="Orca" />
  <img src="https://img.shields.io/badge/-GLM-1C1C1C?style=flat-square" alt="GLM" />
 </p>
 
