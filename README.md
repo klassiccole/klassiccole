@@ -75,7 +75,6 @@ My experience and interests include:
  <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
  <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
  <img src="https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="Visual Studio Code" />
- <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
  <img src="https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white" alt="Android Studio" />
   </p>
 
@@ -103,11 +102,9 @@ My approach is to use AI where it is efficient and verifiable while retaining hu
 #### 💰 [Currency Counter](https://github.com/KlassicCole/currency_calculator)
 An Android application for quickly counting cash and coins with a clean interface and offline support.
 
----
-#### 🎬 [Movie Data Scraper](https://github.com/KlassicCole/movie_data_scraper)
-A Python tool that filters and analyzes IMDb datasets to generate customized movie recommendations.
+#### 🎬 [Recollective](https://recollective.coled.cc)
+Movie & TV discovery and watch-tracking web app, self-hosted on my home server. Live-filtered TMDB browsing with IMDb rating filters, per-profile watched lists, wishlist, import/export, and guest mode.
 
----
 #### 📸 [Cyberflight Studios Website](https://github.com/klassiccole/Cyberflight_Studios_Website)
 A website I designed, developed, and maintain for my digital media business. This project includes website development, content organization, and database-related work.
 
@@ -126,9 +123,8 @@ I’m the founder of [Cyberflight Studios](https://cyberflight.studio), a digita
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Cyberflight Studios Instagram" />
 </a>
   <a href="https://www.tiktok.com/@cyberflightstudios">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white"
-alt="Cyberflight Studios TikTok" />
-</a>
+    <img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" alt="Cyberflight Studios TikTok" />
+  </a>
   <a href="https://www.youtube.com/@cyberflightstudios">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Cyberflight Studios YouTube" />
   </a>
